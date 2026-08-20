@@ -13,11 +13,10 @@ export default function JobCardDetailView() {
   if (fallback) {
     const vehicleRecord =
       vehicles.find((v) => v.regNo === fallback.vehicle) || {};
-    const ownerRecord =
-      customers.find((c) => c.name === fallback.owner) || {};
+    const ownerRecord = customers.find((c) => c.name === fallback.owner) || {};
     jobCard = {
-      ...fallback,
       ...vehicleRecord,
+      ...fallback,
       ownerPhone: ownerRecord.phone || "",
       ownerEmail: ownerRecord.email || "",
       ownerDL: ownerRecord.drivingLicenseNo || "",
