@@ -1,0 +1,437 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.toolbar-search {
+  flex: 1;
+  min-width: 200px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 9px 12px;
+  color: var(--text);
+  font-size: 13px;
+}
+.toolbar-search:focus {
+  border-color: var(--steel);
+}
+.toolbar-search::placeholder {
+  color: var(--text-faint);
+}
+
+.btn {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  padding: 9px 16px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.btn:hover {
+  border-color: var(--steel);
+}
+
+.btn-primary {
+  background: var(--amber);
+  border-color: var(--amber);
+  color: #201404;
+  font-weight: 600;
+}
+.btn-primary:hover {
+  background: #ffb653;
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: transparent;
+  color: var(--text-dim);
+  padding: 6px 10px;
+}
+.btn-ghost:hover {
+  color: var(--text);
+}
+
+.btn-danger {
+  background: transparent;
+  border-color: transparent;
+  color: var(--danger);
+  padding: 6px 10px;
+}
+.btn-danger:hover {
+  text-decoration: underline;
+}
+
+.data-table-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-faint);
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+.data-table td {
+  padding: 12px 16px;
+  font-size: 13.5px;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+}
+
+.data-table tr:last-child td {
+  border-bottom: none;
+}
+.data-table tbody tr:hover {
+  background: var(--surface-2);
+}
+
+.cell-dim {
+  color: var(--text-dim);
+  font-size: 12.5px;
+}
+.cell-mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-dim);
+}
+
+.empty-row td {
+  text-align: center;
+  color: var(--text-faint);
+  padding: 32px 16px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-family: var(--font-mono);
+  padding: 3px 9px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+.badge-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+/* overlay form panel */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 10, 14, 0.6);
+  display: flex;
+  justify-content: flex-end;
+  z-index: 50;
+}
+
+.form-panel {
+  width: 380px;
+  max-width: 92vw;
+  height: 100%;
+  background: var(--surface);
+  border-left: 1px solid var(--border);
+  padding: 22px;
+  overflow-y: auto;
+}
+
+.form-panel-title {
+  font-family: var(--font-display);
+  font-size: 18px;
+  text-transform: uppercase;
+  margin: 0 0 4px;
+}
+
+.form-panel-sub {
+  font-size: 12px;
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  margin: 0 0 20px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  display: block;
+  font-size: 11.5px;
+  color: var(--text-dim);
+  margin-bottom: 6px;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 9px 10px;
+  color: var(--text);
+  font-size: 13px;
+  font-family: inherit;
+}
+.field input:focus,
+.field select:focus {
+  border-color: var(--steel);
+}
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.status-track {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.status-pill {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  padding: 4px 8px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+  color: var(--text-faint);
+}
+
+.status-pill.is-done {
+  color: var(--ok);
+  border-color: rgba(79, 174, 116, 0.4);
+}
+
+.status-pill.is-current {
+  color: #201404;
+  background: var(--amber);
+  border-color: var(--amber);
+  font-weight: 600;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 720px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .field-row {
+    grid-template-columns: 1fr;
+  }
+
+  .form-panel {
+    width: 100%;
+  }
+
+  /* table -> stacked cards */
+  .data-table thead {
+    display: none;
+  }
+
+  .data-table,
+  .data-table tbody,
+  .data-table tr,
+  .data-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .data-table-wrap {
+    border: none;
+    background: transparent;
+    overflow: visible;
+  }
+
+  .data-table tr {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+    padding: 4px 0;
+  }
+
+  .data-table tr:hover {
+    background: var(--surface);
+  }
+
+  .data-table td {
+    border-bottom: none;
+    box-shadow: inset 0 -1px 0 var(--border);
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    text-align: right;
+  }
+
+  .data-table td::before {
+    content: attr(data-label);
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+    text-align: left;
+  }
+
+  /* cells with no meaningful label (empty header / action buttons) */
+  .data-table td:empty,
+  .data-table td[data-label=""]::before {
+    display: none;
+  }
+
+  .empty-row td {
+    display: block;
+    text-align: center;
+  }
+  .empty-row td::before {
+    display: none;
+  }
+
+  .status-track {
+    gap: 6px;
+  }
+
+  /* status workflow row needs its own layout, not the generic td flex */
+  .data-table td.status-cell {
+    display: block;
+    background: var(--surface-2);
+    text-align: left;
+    padding: 14px;
+  }
+
+  .data-table td.status-cell::before {
+    display: none;
+  }
+
+  .status-track {
+    gap: 6px;
+  }
+
+  .status-pill {
+    white-space: nowrap;
+    font-size: 10.5px;
+  }
+
+  .status-cell .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-panel {
+    padding: 16px;
+  }
+}
+
+.overlay--center {
+  align-items: center;
+  justify-content: center;
+}
+
+.qr-card {
+  width: 320px;
+  max-width: 90vw;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: center;
+}
+
+.qr-code-box {
+  display: flex;
+  justify-content: center;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin: 16px 0 10px;
+}
+
+.qr-hint {
+  font-size: 12px;
+  color: var(--text-dim);
+  margin: 0 0 4px;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  .qr-card,
+  .qr-card * {
+    visibility: visible;
+  }
+  .qr-card {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: 320px;
+    height: fit-content;
+    border: none;
+    background: #ffffff;
+  }
+  .qr-card .form-panel-sub,
+  .qr-card .form-panel-title,
+  .qr-card .qr-hint {
+    color: #000000;
+  }
+  .qr-code-box {
+    background: #ffffff !important;
+    border: none !important;
+  }
+  .form-actions {
+    display: none;
+  }
+}
+
+.qr-card .form-actions {
+  justify-content: center;
+  gap: 12px;
+}
+
+.qr-card .form-actions .btn {
+  flex: 1;
+  padding: 11px 16px;
+  text-align: center;
+  font-size: 13.5px;
+}
